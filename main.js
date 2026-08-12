@@ -4,11 +4,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const numeroPases = valoresURL.get('pases');
     const elementoPases = document.getElementById('texto-pases');
 
-    if (elementoPases && numeroPases) {
-        if (numeroPases === '1') {
-            elementoPases.textContent = 'Pase para 1 persona';
+    if (elementoPases) {
+        if (numeroPases === '2') {
+            elementoPases.textContent = 'Pase para 2 personas';
+            elementoPases.style.display = 'block';
         } else {
-            elementoPases.textContent = `Pase para ${numeroPases} personas`;
+            elementoPases.style.display = 'none';
         }
     }
 
