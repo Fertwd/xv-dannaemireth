@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mis 15 Años | Danna Emireth</title>
+    <meta property="og:title" content="Mis 15 Años | Danna Emireth">
+    <meta property="og:description" content="¡Te invito a celebrar mis 15 años!">
+    <meta property="og:type" content="website">
+    
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <audio id="audio-sello" src="audio/sonido.mp3"></audio>
+
+    <div id="pantalla-entrada" class="pantalla-entrada">
+        <div class="puerta puerta-izq" id="puerta-izq">
+            <img src="img/entrada/izq_puerta.png" class="img-base-puerta" alt="">
+            <img src="img/entrada/izq_manija.png" class="img-manija manija-pulsante" alt="">
+        </div>
+        
+        <div class="puerta puerta-der" id="puerta-der">
+            <img src="img/entrada/der_puerta.png" class="img-base-puerta" alt="">
+            <img src="img/entrada/der_manija.png" class="img-manija manija-pulsante" alt="">
+        </div>
+
+        <div id="zona-clic-puertas" class="zona-clic"></div>
+    </div>
+
+    <main id="contenido-invitacion" class="contenido-invitacion">
+        
+        <div class="seccion-img">
+            <img src="img/fondos/1.jpg" class="img-base" alt="">
+            <div class="reproductor-overlay reproductor-western">
+                <audio id="audio-fondo" src="audio/music.mp3"></audio>
+                <div class="tiempo-reproductor">
+                    <span id="tiempo-actual">00:00</span>
+                    <input type="range" id="barra-progreso" value="0" min="0" max="100">
+                    <span id="tiempo-total">00:00</span>
+                </div>
+                <div class="controles-musica">
+                    <button id="btn-retroceder"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z"/></svg></button>
+                    <button id="btn-play-pause">
+                        <svg id="icono-play" viewBox="0 0 24 24" width="36" height="36"><path d="M8 5v14l11-7z"/></svg>
+                        <svg id="icono-pause" viewBox="0 0 24 24" width="36" height="36" style="display: none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                    </button>
+                    <button id="btn-adelantar"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z"/></svg></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="seccion-img">
+            <img src="img/fondos/2.jpg" class="img-base" alt="">
+            
+            <div class="contador-barra">
+                <div class="contador-item">
+                    <span id="dias">00</span>
+                    <span class="contador-label">DÍAS</span>
+                </div>
+                <div class="contador-item">
+                    <span id="horas">00</span>
+                    <span class="contador-label">HRS</span>
+                </div>
+                <div class="contador-item">
+                    <span id="minutos">00</span>
+                    <span class="contador-label">MIN</span>
+                </div>
+                <div class="contador-item">
+                    <span id="segundos">00</span>
+                    <span class="contador-label">SEG</span>
+                </div>
+            </div>
+
+            <a href="https://maps.app.goo.gl/Ccict9QP7NqVJKQH6" target="_blank" class="btn-css btn-ubicacion-1 btn-western">VER UBICACIÓN</a>
+            
+            <a href="https://maps.app.goo.gl/E1mq5KYV3CZ6QPMe8" target="_blank" class="btn-css btn-ubicacion-2 btn-western">VER UBICACIÓN</a>
+        </div>
+    
+        <div class="seccion-img">
+            <img src="img/fondos/3.jpg" class="img-base" alt="">
+            
+            <div class="dress-code-colores">
+                <div class="color-circulo" style="background-color: #f8cdd6;"></div>
+                <div class="color-circulo" style="background-color: #5c141c;"></div>
+                <div class="color-circulo" style="background-color: #ff0000;"></div>
+                <div class="color-circulo" style="background-color: #dc143c;"></div>
+            </div>
+
+            <a href="https://wa.me/528971004048?text=%C2%A1Hola!%20Much%C3%ADsimas%20gracias%20por%20la%20invitaci%C3%B3n.%20Me%20hace%20mucha%20ilusi%C3%B3n%20acompa%C3%B1arlos%20y%20celebrar%20los%2015%20a%C3%B1os%20de%20Danna%20Emireth.%20%C2%A1Confirmo%20mi%20asistencia!" target="_blank" class="btn-css btn-confirmar btn-western">CONFIRMAR ASISTENCIA</a>
+            <a href="#" class="btn-css btn-fotos btn-western">SUBIR FOTOS</a>
+        </div>
+
+        <button id="btn-subir" class="btn-subir btn-subir-western">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 4l8 8h-6v8h-4v-8H4l8-8z"/></svg>
+        </button>
+
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
