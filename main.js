@@ -1,5 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
     
+    const valoresURL = new URLSearchParams(window.location.search);
+    const numeroPases = valoresURL.get('pases');
+    const elementoPases = document.getElementById('texto-pases');
+
+    if (elementoPases && numeroPases) {
+        if (numeroPases === '1') {
+            elementoPases.textContent = 'Pase para 1 persona';
+        } else {
+            elementoPases.textContent = `Pase para ${numeroPases} personas`;
+        }
+    }
+
     const zonaClic = document.getElementById('zona-clic-puertas');
     
     if (zonaClic) {
